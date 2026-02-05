@@ -9,3 +9,10 @@
 * Q&A
 
 ## Meeting notes
+### Project news
+
+### Recent developments
+
+### Discuss feature set for next version (5.7)
+
+### Q&A

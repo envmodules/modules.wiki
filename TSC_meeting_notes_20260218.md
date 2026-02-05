@@ -27,6 +27,8 @@ Following developments have already been landed in `main` branch for next versio
 * [module-info usergroups returns error if gid cannot be mapped](https://github.com/envmodules/modules/issues/604) ✅
 
 Proposed initial feature set for 5.7:
+* [Bind an environment variable on another](https://github.com/envmodules/modules/issues/609)
+* [Add configuration to list module tags that should not be exported](https://github.com/envmodules/modules/issues/608)
 * [Stable hook API for modulefile/modulerc evaluation](https://github.com/envmodules/modules/issues/607)
 * [Add configuration option to enable pagination](https://github.com/envmodules/modules/issues/594)
 * [Report full via path](https://github.com/envmodules/modules/issues/586)

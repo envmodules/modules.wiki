@@ -19,6 +19,7 @@ Next version is 5.7. It is expected to be released somewhere in Q3 2026.
 Following developments have already been landed in `main` branch for next version:
 * [Update order of entries in path environment variable](https://github.com/envmodules/modules/issues/595) ✅
 * [Add abbreviated option for --no-pager](https://github.com/envmodules/modules/issues/606) ✅
+* [Add configuration option to enable pagination](https://github.com/envmodules/modules/issues/594) ✅
 * [Add abbreviated option for --paginate](https://github.com/envmodules/modules/issues/593) ✅
 * [Add installation option not to compress ChangeLog file](https://github.com/envmodules/modules/issues/592) ✅
 * [Give access to getenv in modulerc evaluation context](https://github.com/envmodules/modules/issues/588) ✅
@@ -30,7 +31,6 @@ Proposed initial feature set for 5.7:
 * [Bind an environment variable on another](https://github.com/envmodules/modules/issues/609)
 * [Add configuration to list module tags that should not be exported](https://github.com/envmodules/modules/issues/608)
 * [Stable hook API for modulefile/modulerc evaluation](https://github.com/envmodules/modules/issues/607)
-* [Add configuration option to enable pagination](https://github.com/envmodules/modules/issues/594)
 * [Report full via path](https://github.com/envmodules/modules/issues/586)
 * [Consider module extension only as informational purpose](https://github.com/envmodules/modules/issues/585)
 * [Silent purge fails when super-sticky module prerequisite isn't super-sticky](https://github.com/envmodules/modules/issues/582)

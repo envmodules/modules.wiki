@@ -4,31 +4,54 @@
 
 ## Agenda
 * Project news
+* HPSF Conference 2026
 * Recent developments
 * Discuss feature set for next version (5.7)
 * Q&A
 
 ## Meeting notes
 ### Project news
+* Modules is now a Linux Foundation project under the High Performance Software Foundation (HPSF)
+* We have established an open governance and today's meeting is part of that 
+* New maintainer: welcome Adrien Cotte (AS+)
+  * Modules has now a team of 2 maintainers
+* New website URL: https://envmodules.io
+* Migrated mailing-list: https://lists.hpsf.io/g/modules-interest
+* Not new, but good to advertise again that there is a Chat room on Matrix for Modules: https://matrix.to/#/#modules:matrix.org
+
+## HPSF Conference 2026
+* We will take part of the HPSFcon in Chicago (16-20 march)
+* There will be a session dedicated to Environment Modules on Wednesday afternoon (March 18th)
+* Session open to any "module" implementation
+  * There will be a talk on Lmod (given by Xavier on on behalf of Lmod team which cannot attend the event)
+  * Xavier & Adrien will present Modules roadmap, recent developments and will showcase usually unknown features
+* Full conference schedule: https://events.linuxfoundation.org/hpsf-conference/program/schedule/
+* Registration link: https://events.linuxfoundation.org/hpsf-conference/register/
 
 ### Recent developments
+
+* [Improve performance when loading large amount of modules](https://github.com/envmodules/modules/issues/603)
+  * https://modules.readthedocs.io/en/latest/MIGRATING.html#improving-evaluation-performances
+* [Update order of entries in path environment variable](https://github.com/envmodules/modules/issues/595)
+  * https://modules.readthedocs.io/en/latest/MIGRATING.html#reorder-existing-entries-in-path-like-variables
+* [Add abbreviated option for --no-pager](https://github.com/envmodules/modules/issues/606)
+* [Add abbreviated option for --paginate](https://github.com/envmodules/modules/issues/593)
+* [Add configuration option to enable pagination](https://github.com/envmodules/modules/issues/594)
+  * https://modules.readthedocs.io/en/latest/module.html#mconfig-paginate
+* [Add installation option not to compress ChangeLog file](https://github.com/envmodules/modules/issues/592)
+* [Give access to getenv in modulerc evaluation context](https://github.com/envmodules/modules/issues/588)
+  * https://modules.readthedocs.io/en/latest/modulefile.html#modules-specific-tcl-commands
+* [better code to pass all arguments of cmake function to execute_process](https://github.com/envmodules/modules/issues/419)
+* [module-info usergroups returns error if gid cannot be mapped](https://github.com/envmodules/modules/issues/604)
+* [Add configuration to list module tags that should not be exported](https://github.com/envmodules/modules/issues/608)
+  * https://modules.readthedocs.io/en/latest/module.html#mconfig-non_exportable_tags
 
 ### Discuss feature set for next version (5.7)
 Next version is 5.7. It is expected to be released somewhere in Q3 2026.
 
-Following developments have already been landed in `main` branch for next version:
-* [Update order of entries in path environment variable](https://github.com/envmodules/modules/issues/595) ✅
-* [Add abbreviated option for --no-pager](https://github.com/envmodules/modules/issues/606) ✅
-* [Add configuration option to enable pagination](https://github.com/envmodules/modules/issues/594) ✅
-* [Add abbreviated option for --paginate](https://github.com/envmodules/modules/issues/593) ✅
-* [Add installation option not to compress ChangeLog file](https://github.com/envmodules/modules/issues/592) ✅
-* [Give access to getenv in modulerc evaluation context](https://github.com/envmodules/modules/issues/588) ✅
-* [better code to pass all arguments of cmake function to execute_process](https://github.com/envmodules/modules/issues/419) ✅
-* [Improve performance when loading large amount of modules](https://github.com/envmodules/modules/issues/603) ✅
-* [module-info usergroups returns error if gid cannot be mapped](https://github.com/envmodules/modules/issues/604) ✅
-* [Add configuration to list module tags that should not be exported](https://github.com/envmodules/modules/issues/608) ✅
+The Recent developments presented have already been landed in the `main` branch for next version.
 
-Proposed initial feature set for 5.7:
+In addition to that, the following features are proposed for 5.7:
 * [Add user guide to demonstrate not well known features](https://github.com/envmodules/modules/issues/610)
 * [Bind an environment variable on another](https://github.com/envmodules/modules/issues/609)
 * [Stable hook API for modulefile/modulerc evaluation](https://github.com/envmodules/modules/issues/607)

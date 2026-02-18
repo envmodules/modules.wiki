@@ -69,7 +69,7 @@ This will be reviewed at next TSC meeting (during Q2) to determine if other addi
 
 ### Collaboration with other projects
 
-We contribute to other projects that make use or support `module`:
+We contribute to other projects that make use or support `module`, currently:
 * [EasyBuild](https://easybuild.io/): collaboration last summer to improve their support for Environment Modules
 * [Spack](https://spack.io/): upcoming work to be able to build hierarchical modulefiles for `Tcl`
 * [EESSI](https://www.eessi.io/): upcoming work to add support for Environment Modules as a `module` tool

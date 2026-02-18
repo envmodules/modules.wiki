@@ -1,7 +1,6 @@
 # Technical Steering Committee meeting 2026-02-18
 * Date: **Wednesday, February 18 at 5:00 PM CET**
 * Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99574628270?password=a922b10d-f715-4de7-bcc3-bfc6ae82435c
-* Attendees: 8
 
 ## Agenda
 * Project news
@@ -13,6 +12,8 @@
 * Next meeting
 
 ## Meeting notes
+Attendees: 8 (maintainers: 2/2)
+
 ### Project news
 * Modules is now a Linux Foundation project under the High Performance Software Foundation (HPSF)
 * We have established an open governance and today's meeting is part of that 
@@ -76,6 +77,10 @@ We contribute to other projects that make use or support `module`, currently:
 * [EESSI](https://www.eessi.io/): upcoming work to add support for Environment Modules as a `module` tool
 
 ### Q&A
+* How to test the performance improvements described
+  * Available in `main` branch (you can install `main` version with Spack: `spack install environment-modules@main`)
+  * Examples modulefiles to test against large number of modulefiles are available in the repository (`testsuite/modulefiles.eb`)
+* Many thanks for the work done on the project
 
 ### Next meeting
 

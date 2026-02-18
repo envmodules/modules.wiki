@@ -7,7 +7,9 @@
 * HPSF Conference 2026
 * Recent developments
 * Discuss feature set for next version (5.7)
+* Collaboration with other projects
 * Q&A
+* Next meeting
 
 ## Meeting notes
 ### Project news
@@ -65,4 +67,15 @@ In addition to that, the following features are proposed for 5.7:
 
 This will be reviewed at next TSC meeting (during Q2) to determine if other additions are possible.
 
+### Collaboration with other projects
+
+We contribute to other projects that make use or support `module`:
+* [EasyBuild](https://easybuild.io/): collaboration last summer to improve their support for Environment Modules
+* [Spack](https://spack.io/): upcoming work to be able to build hierarchical modulefiles for `Tcl`
+* [EESSI](https://www.eessi.io/): upcoming work to add support for Environment Modules as a `module` tool
+
 ### Q&A
+
+### Next meeting
+
+Wednesday 20 may 5pm Central European Summer Time (CEST)

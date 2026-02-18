@@ -78,4 +78,4 @@ We contribute to other projects that make use or support `module`:
 
 ### Next meeting
 
-Wednesday 20 may 5pm Central European Summer Time (CEST)
+**Wednesday, May 20 at 5:00 PM CEST** (Central European Summer Time)

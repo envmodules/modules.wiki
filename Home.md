@@ -6,10 +6,11 @@
 # Technical Steering Committee (TSC)
 
 ## Next TSC meeting
-* Date: **Wednesday, February 18 at 5:00 PM CET**
-* Agenda: [2026-02-18](TSC_meeting_notes_20260218)
+* Date: **Wednesday, May 20 at 5:00 PM CEST** (Central European Summer Time)
+* Agenda: [2026-05-20](TSC_meeting_notes_20260520)
 * Audience: the meeting is **open to anyone** interested in the project and its ongoing work
-* Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99574628270?password=a922b10d-f715-4de7-bcc3-bfc6ae82435c
+* Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/96582126189?password=cf5f9ffa-24e1-41a6-8f12-e0ef4e69969c
 
 ## TSC meeting notes
+* [2026-05-20](TSC_meeting_notes_20260520)
 * [2026-02-18](TSC_meeting_notes_20260218)

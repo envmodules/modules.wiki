@@ -1,6 +1,7 @@
 # Technical Steering Committee meeting 2026-02-18
 * Date: **Wednesday, February 18 at 5:00 PM CET**
 * Link: https://zoom-lfx.platform.linuxfoundation.org/meeting/99574628270?password=a922b10d-f715-4de7-bcc3-bfc6ae82435c
+* Attendees: 8
 
 ## Agenda
 * Project news
@@ -21,7 +22,7 @@
 * Migrated mailing-list: https://lists.hpsf.io/g/modules-interest
 * Not new, but good to advertise again that there is a Chat room on Matrix for Modules: https://matrix.to/#/#modules:matrix.org
 
-## HPSF Conference 2026
+### HPSF Conference 2026
 * We will take part of the HPSFcon in Chicago (16-20 march)
 * There will be a session dedicated to Environment Modules on Wednesday afternoon (March 18th)
 * Session open to any "module" implementation

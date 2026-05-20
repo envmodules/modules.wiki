@@ -11,7 +11,7 @@
 * Next meeting
 
 ## Meeting notes
-Attendees: ? (maintainers: ?/2)
+Attendees: 2 (maintainers: 2/2)
 
 ### Project news
 * HPSF conference 2026 was great
@@ -74,6 +74,8 @@ Following features already set for 5.7 still need to be developed:
   * Need feedback from us to help Achim progress on these developments
 
 ### Q&A
+* Is there a review process for HPSF projects?
+  * Yes, each HPSF project should be reviewed every 2 years to assess if their lifecycle level has changed
 
 ## Next meeting
 Wednesday, July 15 at 5:00 PM CEST (Central European Summer Time)

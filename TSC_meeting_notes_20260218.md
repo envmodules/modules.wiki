@@ -82,6 +82,6 @@ We contribute to other projects that make use or support `module`, currently:
   * Examples modulefiles to test against large number of modulefiles are available in the repository (`testsuite/modulefiles.eb`)
 * Many thanks for the work done on the project
 
-### Next meeting
+## Next meeting
 
 **Wednesday, May 20 at 5:00 PM CEST** (Central European Summer Time)

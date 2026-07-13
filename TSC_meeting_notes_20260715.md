@@ -44,11 +44,11 @@ Next version (5.7) is still expected somewhere in Q3 2026 (september?).
 The Recent developments presented today and during last TSC meeting have already been landed in the `main` branch for next version.
 
 New features or bug fixes proposed for 5.7:
-* [Loading a module with a prereq ending with / leads to an error](https://github.com/envmodules/modules/issues/640)
 * [couldn't load file "/viper/u1/system/soft/RHEL_9/packages/x86_64/Modules/5.4.0/lib/libtclenvmodules.so"
 ](https://github.com/envmodules/modules/issues/644)
 * [complete -p commands do not work with source-sh](https://github.com/envmodules/modules/issues/646)
 * [domainname(1) is not available distros using Inetutils like ArchLinux causing various breakages](https://github.com/envmodules/modules/issues/645)
+* [A better ways to set modules clearly and safely on Windows platform](https://github.com/envmodules/modules/issues/634)
 
 Following features already set for 5.7 still need to be developed:
 * [Add user guide to demonstrate not well known features](https://github.com/envmodules/modules/issues/610)

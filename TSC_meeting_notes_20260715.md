@@ -66,4 +66,4 @@ Following features already set for 5.7 still need to be developed:
 ### Q&A
 
 ## Next meeting
-FIXME
+Wednesday, October 14 at 5:00 PM CEST (Central European Summer Time)

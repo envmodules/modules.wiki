@@ -34,6 +34,8 @@ Attendees: ? (maintainers: ?/2)
 * [Consider module extension only as informational purpose](https://github.com/envmodules/modules/issues/585)
 * [Initialize path-like env variable to a configured value when first time set](https://github.com/envmodules/modules/issues/572)
 * [Make Python init more language native](https://github.com/envmodules/modules/pull/600)
+
+Features or bug fixes created after last TSC meeting:
 * [Loading a module with a prereq ending with / leads to an error](https://github.com/envmodules/modules/issues/640)
 
 ### Review feature set for next version (5.7)
@@ -54,6 +56,7 @@ Following features already set for 5.7 still need to be developed:
 * [Silent purge fails when super-sticky module prerequisite isn't super-sticky](https://github.com/envmodules/modules/issues/582)
 * [Improve cache mechanism when modulepath contains a large amount of non-modulefiles](https://github.com/envmodules/modules/issues/562)
 * [Improve performance when loading a given module with numerous alternative versions or non-modulefile](https://github.com/envmodules/modules/issues/561)
+  * [Super-speed caching for static module directory trees](https://github.com/envmodules/modules/issues/629) may be a way to fix this one
 
 ### Work post next version
 * EESSI integration

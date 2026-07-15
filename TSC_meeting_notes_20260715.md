@@ -11,7 +11,7 @@
 * Next meeting
 
 ## Meeting notes
-Attendees: ? (maintainers: ?/2)
+Attendees: 4 (maintainers: 2/2)
 
 ### Project news
 * Cirrus CI has shut down in June
@@ -46,7 +46,7 @@ Next version (5.7) is still expected somewhere in Q3 2026 (september?).
 
 The Recent developments presented today and during last TSC meeting have already been landed in the `main` branch for next version.
 
-New features or bug fixes proposed for 5.7:
+New features or bug fixes proposed for 5.7 (accepted):
 * [domainname(1) is not available distros using Inetutils like ArchLinux causing various breakages](https://github.com/envmodules/modules/issues/645)
 * [A better ways to set modules clearly and safely on Windows platform](https://github.com/envmodules/modules/issues/634)
 
@@ -64,6 +64,7 @@ Following features already set for 5.7 still need to be developed:
 * Pmodules features integration
 
 ### Q&A
+No specific question raised.
 
 ## Next meeting
 Wednesday, October 14 at 5:00 PM CEST (Central European Summer Time)

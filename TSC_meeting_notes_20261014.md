@@ -22,3 +22,5 @@ Attendees: ? (maintainers: ?/2)
 
 
 ## Next meeting
+
+Wednesday, December 16 at 5:00 PM CET (Central European Time)

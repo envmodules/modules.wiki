@@ -16,6 +16,9 @@ Attendees: ? (maintainers: ?/2)
 * [Modules 5.7.0](https://github.com/envmodules/modules/releases/tag/v5.7.0) released on September 21
 * Security: [Command injection in Bash completion via malicious module names containing shell meta-characters](https://github.com/envmodules/modules/security/advisories/GHSA-8hrw-p88g-qhmg) (CVE-2026-85013)
   * Fixed in 5.7.0 and backported in 5.6.2, 5.3.2 and 4.5.4 releases published on September 7
+* [Linux kernel policy on AI coding assistants adopted](https://github.com/envmodules/modules/pull/653) (see [Contributing guide](https://modules.readthedocs.io/en/latest/CONTRIBUTING.html#ai-coding-assistants))
+  * Contributions may be made with AI assistance, disclosed with an `Assisted-by:` trailer; only the human contributor signs off (DCO)
+  * [AGENTS.md](https://github.com/envmodules/modules/pull/655) added to guide AI coding assistants working on the repository
 
 ### Recent developments
 
@@ -54,7 +57,6 @@ Other notable changes (no related issue):
 * [Restore dependent reload list when an evaluation is rolled back](https://github.com/envmodules/modules/pull/704)
 * Testsuite: [completion testsuite covering bash, zsh, fish and tcsh](https://github.com/envmodules/modules/pull/670), [cookbook testsuite to validate documented recipes](https://github.com/envmodules/modules/pull/671), [close remaining coverage gaps in tcl/](https://github.com/envmodules/modules/pull/672)
 * [ClusterFuzzLite fuzzing for lib/envmodules.c](https://github.com/envmodules/modules/pull/662)
-* [Adopt Linux kernel policy on AI coding assistants](https://github.com/envmodules/modules/pull/653) and [add AGENTS.md](https://github.com/envmodules/modules/pull/655)
 
 Features or bug fixes created after last TSC meeting:
 * [Ability to set umask](https://github.com/envmodules/modules/issues/649)

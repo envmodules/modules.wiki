@@ -13,6 +13,9 @@
 Attendees: ? (maintainers: ?/2)
 
 ### Project news
+* [Modules 5.7.0](https://github.com/envmodules/modules/releases/tag/v5.7.0) released on September 21
+* Security: [Command injection in Bash completion via malicious module names containing shell meta-characters](https://github.com/envmodules/modules/security/advisories/GHSA-8hrw-p88g-qhmg) (CVE-2026-85013)
+  * Fixed in 5.7.0 and backported in 5.6.2, 5.3.2 and 4.5.4 releases published on September 7
 
 ### Recent developments
 
@@ -20,8 +23,16 @@ Attendees: ? (maintainers: ?/2)
   * Pull request series reduced to [#52701](https://github.com/spack/spack/pull/52701), [#52702](https://github.com/spack/spack/pull/52702), [#52704](https://github.com/spack/spack/pull/52704) and [#52705](https://github.com/spack/spack/pull/52705) ([#52703](https://github.com/spack/spack/pull/52703) folded into #52701 to ease the review)
   * Review of #52701 in progress with Spack maintainers
 
-* Security: [Command injection in Bash completion via malicious module names containing shell meta-characters](https://github.com/envmodules/modules/security/advisories/GHSA-8hrw-p88g-qhmg) (CVE-2026-85013)
-  * Fixed in 5.7.0 and backported in 5.6.2, 5.3.2 and 4.5.4 releases published on September 7
+* Spack: other pull requests submitted to improve Environment Modules support
+  * [Add `defaults_format` option to define default versions in modulerc](https://github.com/spack/spack/pull/52945)
+  * [Add option to keep tcl module cache updated](https://github.com/spack/spack/pull/52962)
+  * [Add tcl `conflict_on_name` option](https://github.com/spack/spack/pull/52971) (reflexive conflict)
+  * [Add `alias` option to define module aliases in modulerc](https://github.com/spack/spack/pull/52981)
+
+* OpenHPC: [add Environment Modules as an alternative to Lmod](https://github.com/openhpc/ohpc/pull/2743) (closes [component submission #2470](https://github.com/openhpc/ohpc/issues/2470))
+  * New `environment-modules-ohpc` package (Modules 5.7.0), installable side by side with `lmod-ohpc`, the active tool being selected through alternatives
+  * Preparatory work already merged: [generic module tool requirement in packages](https://github.com/openhpc/ohpc/pull/2679), [Lua modulefiles translated to Tcl with default version defined by `.version` file](https://github.com/openhpc/ohpc/pull/2680), [default login environment packages independent of the module tool](https://github.com/openhpc/ohpc/pull/2681), [alternatives in Lmod package for startup scripts and modulecmd](https://github.com/openhpc/ohpc/pull/2695), plus CI and package build fixes
+  * Review in progress with OpenHPC maintainers
 
 Issues done since last TSC meeting (all part of 5.7.0):
 * [Improve performance when loading a given module with numerous alternative versions or non-modulefile](https://github.com/envmodules/modules/issues/561)

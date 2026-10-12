@@ -22,7 +22,7 @@ Attendees: ? (maintainers: ?/2)
 * [HPSF Conference 2027](https://hpsf.io/blog/2026/call-for-proposals-now-open-speak-at-the-hpsf-conference-2027/), April 12-16, 2027 in Montreal, Quebec
   * We plan to have a Modules project session there
   * CFP for general sessions is open (deadline: January 17, 2027)
-  * CFP for project sessions will soon be opened
+  * CFP for project sessions will soon be opened (same deadline)
 
 ### Recent developments
 
@@ -75,11 +75,9 @@ Features or bug fixes created after last TSC meeting:
 
 * [EESSI](https://www.eessi.io/) integration
   * Add support for Environment Modules as `module` tool of the EESSI software stack, like done for OpenHPC
-  * Work not started yet
 
 * [Pmodules](https://github.com/Pmodules/Pmodules) features integration
   * Achim Gsell proposes to integrate Pmodules features into Modules, design notes available at https://github.com/Pmodules/Pmodules/wiki
-  * Feedback from us needed to help Achim progress on these developments
 
 * Spack and OpenHPC pull requests listed in Recent developments still need to be reviewed and merged
 

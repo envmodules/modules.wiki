@@ -19,6 +19,10 @@ Attendees: ? (maintainers: ?/2)
 * [Linux kernel policy on AI coding assistants adopted](https://github.com/envmodules/modules/pull/653) (see [Contributing guide](https://modules.readthedocs.io/en/latest/CONTRIBUTING.html#ai-coding-assistants))
   * Contributions may be made with AI assistance, disclosed with an `Assisted-by:` trailer; only the human contributor signs off (DCO)
   * [AGENTS.md](https://github.com/envmodules/modules/pull/655) added to guide AI coding assistants working on the repository
+* [HPSF Conference 2027](https://hpsf.io/blog/2026/call-for-proposals-now-open-speak-at-the-hpsf-conference-2027/), April 12-16, 2027 in Montreal, Quebec
+  * We plan to have a Modules project session there
+  * CFP for general sessions is open (deadline: January 17, 2027)
+  * CFP for project sessions will soon be opened
 
 ### Recent developments
 

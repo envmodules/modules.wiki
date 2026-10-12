@@ -64,6 +64,21 @@ Features or bug fixes created after last TSC meeting:
 
 ### Work ahead
 
+* Priority for next version (5.8): [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
+  * #1 feature asked by the community at HPSFcon 2026
+  * Goal is maximum compatibility with Lmod: support the Lua modulefile functions defined by Lmod and the same precedence rules between Tcl and Lua modulefiles, so no specific syntax to learn
+  * Related: [Convert Lua modulefile to Tcl modulefile](https://github.com/envmodules/modules/issues/574) (through `sh-to-mod` with an `lmod` shell kind)
+
+* [EESSI](https://www.eessi.io/) integration
+  * Add support for Environment Modules as `module` tool of the EESSI software stack, like done for OpenHPC
+  * Work not started yet
+
+* [Pmodules](https://github.com/Pmodules/Pmodules) features integration
+  * Achim Gsell proposes to integrate Pmodules features into Modules, design notes available at https://github.com/Pmodules/Pmodules/wiki
+  * Feedback from us needed to help Achim progress on these developments
+
+* Spack and OpenHPC pull requests listed in Recent developments still need to be reviewed and merged
+
 ### Q&A
 
 

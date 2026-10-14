@@ -10,7 +10,7 @@
 * Next meeting
 
 ## Meeting notes
-Attendees: ? (maintainers: ?/2)
+Attendees: 4 (maintainers: 2/2)
 
 ### Project news
 * [Modules 5.7.0](https://github.com/envmodules/modules/releases/tag/v5.7.0) released on September 21
@@ -109,7 +109,10 @@ Features or bug fixes proposed for next version (5.8):
 * [Add a module-info sub-command returning the version of the evaluating modulefile](https://github.com/envmodules/modules/issues/713)
 
 ### Q&A
-
+Other feature ideas that we got at HPSFcon26:
+* add support for verbosity option on envml tool (-v, -s, -vv, -D, -DD)
+* be able to configure a list of initrc file (like with MODULERCFILE environment variable for global rc file)
+* let user specify their default value for variant
 
 ## Next meeting
 

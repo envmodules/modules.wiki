@@ -65,20 +65,6 @@ Other notable changes (no related issue):
 * Testsuite: [completion testsuite covering bash, zsh, fish and tcsh](https://github.com/envmodules/modules/pull/670), [cookbook testsuite to validate documented recipes](https://github.com/envmodules/modules/pull/671), [close remaining coverage gaps in tcl/](https://github.com/envmodules/modules/pull/672)
 * [ClusterFuzzLite fuzzing for lib/envmodules.c](https://github.com/envmodules/modules/pull/662)
 
-Features or bug fixes created after last TSC meeting:
-* [Ability to set umask](https://github.com/envmodules/modules/issues/649)
-* [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
-* [Provide a script and cookbook recipe to convert a Lua modulefile tree into Tcl modulefiles](https://github.com/envmodules/modules/issues/711)
-* [Let users and sites define their own sub-command aliases](https://github.com/envmodules/modules/issues/712)
-* [Add a module-info sub-command returning the version of the evaluating modulefile](https://github.com/envmodules/modules/issues/713)
-* [Ability to hide a module variant](https://github.com/envmodules/modules/issues/714)
-* [Load the dependencies of a module without loading the module itself](https://github.com/envmodules/modules/issues/715)
-* [Cookbook recipe on integrating licensed software with license servers and Slurm license management](https://github.com/envmodules/modules/issues/716)
-* [Derive the Tcl interpreter shell from --with-tcl when --with-tclsh is not set](https://github.com/envmodules/modules/issues/717)
-* [Give unprivileged users a way to access the module events logged for them](https://github.com/envmodules/modules/issues/718)
-* [Add a module shell sub-command to open an interactive shell in a temporary module environment](https://github.com/envmodules/modules/issues/719)
-* [Improve whatis and search output readability: wrap to terminal width and stop repeating the module name](https://github.com/envmodules/modules/issues/720)
-
 ### Work ahead
 
 * Priority for next version (5.8): [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
@@ -93,6 +79,33 @@ Features or bug fixes created after last TSC meeting:
   * Achim Gsell proposes to integrate Pmodules features into Modules, design notes available at https://github.com/Pmodules/Pmodules/wiki
 
 * Spack and OpenHPC pull requests listed in Recent developments still need to be reviewed and merged
+
+Features or bug fixes created after last TSC meeting:
+* [Ability to set umask](https://github.com/envmodules/modules/issues/649)
+* [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
+* [Provide a script and cookbook recipe to convert a Lua modulefile tree into Tcl modulefiles](https://github.com/envmodules/modules/issues/711)
+* [Let users and sites define their own sub-command aliases](https://github.com/envmodules/modules/issues/712)
+* [Add a module-info sub-command returning the version of the evaluating modulefile](https://github.com/envmodules/modules/issues/713)
+* [Ability to hide a module variant](https://github.com/envmodules/modules/issues/714)
+* [Load the dependencies of a module without loading the module itself](https://github.com/envmodules/modules/issues/715)
+* [Cookbook recipe on integrating licensed software with license servers and Slurm license management](https://github.com/envmodules/modules/issues/716)
+* [Derive the Tcl interpreter shell from --with-tcl when --with-tclsh is not set](https://github.com/envmodules/modules/issues/717)
+* [Give unprivileged users a way to access the module events logged for them](https://github.com/envmodules/modules/issues/718)
+* [Add a module shell sub-command to open an interactive shell in a temporary module environment](https://github.com/envmodules/modules/issues/719)
+* [Improve whatis and search output readability: wrap to terminal width and stop repeating the module name](https://github.com/envmodules/modules/issues/720)
+
+Features or bug fixes proposed for next version (5.8):
+* [Improve whatis and search output readability: wrap to terminal width and stop repeating the module name](https://github.com/envmodules/modules/issues/720)
+* [Derive the Tcl interpreter shell from --with-tcl when --with-tclsh is not set](https://github.com/envmodules/modules/issues/717)
+* [Let users and sites define their own sub-command aliases](https://github.com/envmodules/modules/issues/712)
+* [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
+* [Ability to set umask](https://github.com/envmodules/modules/issues/649)
+* [Allow to shadow alias with actual module](https://github.com/envmodules/modules/issues/584)
+* [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
+* [Implement a `command-not-found`-like feature](https://github.com/envmodules/modules/issues/541)
+* [Assigning priority weight on values to add to path-like variables](https://github.com/envmodules/modules/issues/185)
+* [add completion on fish shell for `ml` command](https://github.com/envmodules/modules/issues/417)
+* [add completion on zsh shell for `ml` command](https://github.com/envmodules/modules/issues/418)
 
 ### Q&A
 

@@ -23,6 +23,9 @@ Attendees: ? (maintainers: ?/2)
   * We plan to have a Modules project session there
   * CFP for general sessions is open (deadline: January 17, 2027)
   * CFP for project sessions will soon be opened (same deadline)
+* Webinar [The HPSF: Building the Future of High-Performance Software, Together](https://ideas-productivity.org/events/hpcbp-101-hpsf), October 28 at 1:00 PM EDT (IDEAS HPC Best Practices series)
+  * Presents HPSF and the support it offers to hosted projects, then focuses on two projects that joined the foundation: Environment Modules and WarpX
+  * Xavier presents how Modules integration into the foundation was managed and the concrete benefits realized
 
 ### Recent developments
 

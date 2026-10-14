@@ -100,12 +100,13 @@ Features or bug fixes proposed for next version (5.8):
 * [Let users and sites define their own sub-command aliases](https://github.com/envmodules/modules/issues/712)
 * [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
 * [Ability to set umask](https://github.com/envmodules/modules/issues/649)
-* [Allow to shadow alias with actual module](https://github.com/envmodules/modules/issues/584)
+* [Add date-stamp to json output](https://github.com/envmodules/modules/issues/615)
 * [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
 * [Implement a `command-not-found`-like feature](https://github.com/envmodules/modules/issues/541)
 * [Assigning priority weight on values to add to path-like variables](https://github.com/envmodules/modules/issues/185)
 * [add completion on fish shell for `ml` command](https://github.com/envmodules/modules/issues/417)
 * [add completion on zsh shell for `ml` command](https://github.com/envmodules/modules/issues/418)
+* [Add a module-info sub-command returning the version of the evaluating modulefile](https://github.com/envmodules/modules/issues/713)
 
 ### Q&A
 

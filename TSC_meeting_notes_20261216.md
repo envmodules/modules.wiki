@@ -43,8 +43,6 @@ Other notable changes (no related issue):
 * Doc: [guide to contribute a new command line switch](https://github.com/envmodules/modules/pull/728)
 * [Attribute file copyright to Modules Contributors](https://github.com/envmodules/modules/pull/748)
   * File headers now carry a single collective `Copyright (C) Modules Contributors` notice, without years, like already done for the documentation
-  * Replaces the notices naming individual authors or their employer, as contributors retain the copyright on their contributions (project charter, section 7.a)
-  * `add.modules` and `mkroot` scripts and third-party files keep their existing notice
 
 ### Work ahead
 

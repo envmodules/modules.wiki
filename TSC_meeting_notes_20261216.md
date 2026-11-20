@@ -41,6 +41,10 @@ Other notable changes (no related issue):
 * [Give an empty standard input to shell run by source-sh and sh-to-mod](https://github.com/envmodules/modules/commit/1e369b74cc06bfb8d820bce301caec4454db0c1e)
 * Testsuite: [run testsuite files in parallel](https://github.com/envmodules/modules/pull/726) (`make test JOBS=8` or `script/mt -j`, also enabled on CI jobs)
 * Doc: [guide to contribute a new command line switch](https://github.com/envmodules/modules/pull/728)
+* [Attribute file copyright to Modules Contributors](https://github.com/envmodules/modules/pull/748)
+  * File headers now carry a single collective `Copyright (C) Modules Contributors` notice, without years, like already done for the documentation
+  * Replaces the notices naming individual authors or their employer, as contributors retain the copyright on their contributions (project charter, section 7.a)
+  * `add.modules` and `mkroot` scripts and third-party files keep their existing notice
 
 ### Work ahead
 

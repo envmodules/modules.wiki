@@ -20,11 +20,12 @@ Attendees: ? (maintainers: ?/2)
   * [Add `--regexp` option to `module-forbid`, `module-hide`, `module-tag` and `module-warn` commands and `module-forbid-regex` and `module-hide-regex` modulerc commands](https://github.com/envmodules/modules/pull/741)
   * [Set family version environment variables on `family` command](https://github.com/envmodules/modules/pull/739) (`MODULES_FAMILY_<NAME>_VERSION` and `LMOD_FAMILY_<NAME>_VERSION`)
   * [Add `--enable-like-lmod` configure option](https://github.com/envmodules/modules/pull/744) to enable all the options making `module` behave similarly to Lmod
-  * [Update Lmod comparison for Lmod 9.4.5 and describe `path_entry_reorder` on path commands](https://github.com/envmodules/modules/pull/736)
 
 Issues done since last TSC meeting (all landed in `main` branch for 5.8):
 * [Assigning priority weight on values to add to path-like variables](https://github.com/envmodules/modules/issues/185)
   * New `--priority` option on `prepend-path`, `append-path` and `use`
+* [add `--ignore` option to `sh-to-mod` sub-command](https://github.com/envmodules/modules/issues/532)
+  * Feature added to 5.8 after last TSC meeting: withdraw some kinds of environment change made by the evaluated shell script, like the `--ignore` option of `source-sh` modulefile command does
 * [Add date-stamp to json output](https://github.com/envmodules/modules/issues/615)
   * New `avail_json_output`, `list_json_output` and `spider_json_output` configuration options, `--output` switch accepted on `--json` output mode and new `mtime` element
 * [Ability to set umask](https://github.com/envmodules/modules/issues/649)
@@ -46,11 +47,6 @@ Other notable changes (no related issue):
 * Priority for next version (5.8): [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
   * [Design notes](https://github.com/envmodules/modules/pull/742) submitted for review
 
-New feature added to next version (5.8) since last TSC meeting:
-* [add `--ignore` option to `sh-to-mod` sub-command](https://github.com/envmodules/modules/issues/532)
-  * Withdraw some kinds of environment change made by the evaluated shell script, like the `--ignore` option of `source-sh` modulefile command does
-  * [Pull request](https://github.com/envmodules/modules/pull/746) submitted
-
 Features or bug fixes created after last TSC meeting:
 * [Add verbosity options to envml](https://github.com/envmodules/modules/issues/721)
 * [Allow a configurable list of initrc files](https://github.com/envmodules/modules/issues/722)
@@ -59,7 +55,6 @@ Features or bug fixes created after last TSC meeting:
 * [Error when implicit_requirement is set to 0 in initrc](https://github.com/envmodules/modules/issues/740)
 
 Features or bug fixes set for next version (5.8) that still need to be developed:
-* [add `--ignore` option to `sh-to-mod` sub-command](https://github.com/envmodules/modules/issues/532)
 * [Let users and sites define their own sub-command aliases](https://github.com/envmodules/modules/issues/712)
 * [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
 * [Lua modulefile support](https://github.com/envmodules/modules/issues/573)

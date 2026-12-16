@@ -10,7 +10,7 @@
 * Next meeting
 
 ## Meeting notes
-Attendees: ? (maintainers: ?/2)
+Attendees: 2 (maintainers: 2/2)
 
 ### Project news
 * HPSF conference 2027 : April 12-16 2027, Montreal (Canada)
@@ -108,6 +108,8 @@ Features or bug fixes proposed for next version (5.8), see [`candidate-for-next-
 * [Ability to hide a module variant](https://github.com/envmodules/modules/issues/714)
 * [Support for Groovy](https://github.com/envmodules/modules/issues/446)
 
+This `candidate-for-next-release` list is accepted into the v5.8 roadmap
+
 Features or bug fixes set for next version (5.8) that still need to be developed:
 * [Follow-up of not well known features in the user guide](https://github.com/envmodules/modules/issues/692)
 * [Lua modulefile support](https://github.com/envmodules/modules/issues/573)
@@ -116,6 +118,7 @@ Features or bug fixes set for next version (5.8) that still need to be developed
 * [add completion on zsh shell for `ml` command](https://github.com/envmodules/modules/issues/418) (pull request [#656](https://github.com/envmodules/modules/pull/656))
 
 ### Q&A
+No specific subject raised
 
 ## Next meeting
 Wednesday, February 17 at 5:00 PM CET (Central European Time)

@@ -13,6 +13,14 @@
 Attendees: ? (maintainers: ?/2)
 
 ### Project news
+* HPSF conference 2027 : April 12-16 2027, Montreal (Canada)
+  * https://hpsf.io/event/hpsf-conference-2027/
+  * Project session for Modules project on Wednesday 14 afternoon
+  * Call for Proposal open until January 17th : https://events.linuxfoundation.org/hpsf-conference/program/cfp/
+  * Come share your experience using, deploying or extending Modules
+
+* Modules talk accepted at FOSDEM2027 in HPC devroom:
+  * https://fosdem.org/2027/schedule/event/fosdem-2027-12874-doing-more-with-the-module-command-in-2027/
 
 ### Recent developments
 
@@ -110,3 +118,4 @@ Features or bug fixes set for next version (5.8) that still need to be developed
 ### Q&A
 
 ## Next meeting
+Wednesday, February 17 at 5:00 PM CET (Central European Time)
